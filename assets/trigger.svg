@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="t d">
+<title id="t">Time-driven trigger every 5 minutes</title>
+<desc id="d">Add Trigger settings in Google Apps Script: function checkWebsites, event source Time-driven, type Minutes timer, interval Every 5 minutes, then Save.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+@keyframes v0{0%,8%{opacity:0}12%,94%{opacity:1}97%,100%{opacity:0}} .v0{animation:v0 10s infinite}
+@keyframes h0{0%,5%{stroke:#DADCE0}6%,16%{stroke:#1A73E8}17%,100%{stroke:#DADCE0}} .h0{animation:h0 10s infinite}
+@keyframes v1{0%,24%{opacity:0}28%,94%{opacity:1}97%,100%{opacity:0}} .v1{animation:v1 10s infinite}
+@keyframes h1{0%,21%{stroke:#DADCE0}22%,32%{stroke:#1A73E8}33%,100%{stroke:#DADCE0}} .h1{animation:h1 10s infinite}
+@keyframes v2{0%,40%{opacity:0}44%,94%{opacity:1}97%,100%{opacity:0}} .v2{animation:v2 10s infinite}
+@keyframes h2{0%,37%{stroke:#DADCE0}38%,48%{stroke:#1A73E8}49%,100%{stroke:#DADCE0}} .h2{animation:h2 10s infinite}
+@keyframes v3{0%,56%{opacity:0}60%,94%{opacity:1}97%,100%{opacity:0}} .v3{animation:v3 10s infinite}
+@keyframes h3{0%,53%{stroke:#DADCE0}54%,64%{stroke:#1A73E8}65%,100%{stroke:#DADCE0}} .h3{animation:h3 10s infinite}
+@keyframes sv{0%,72%{transform:scale(1)}75%{transform:scale(.94)}78%,100%{transform:scale(1)}} .sv{transform-box:fill-box;transform-origin:center;animation:sv 10s infinite}
+@keyframes ok{0%,78%{opacity:0}81%,94%{opacity:1}97%,100%{opacity:0}} .ok{animation:ok 10s infinite}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B1E26"/><stop offset="1" stop-color="#14161B"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000" flood-opacity=".5"/></filter></defs>
+<rect width="960" height="420" rx="20" fill="url(#bg)"/><rect width="960" height="420" rx="20" fill="url(#grid)"/>
+<g filter="url(#sh)"><rect x="270" y="30" width="420" height="360" rx="12" fill="#fff"/></g>
+<text x="300" y="68" font-size="18" font-weight="600" fill="#202124">Add Trigger for Website monitor</text>
+<text x="300" y="96" font-size="12.5" fill="#5F6368">Choose which function to run</text>
+<rect class="h0" x="300" y="104" width="360" height="36" rx="6" fill="#fff" stroke="#DADCE0" stroke-width="1.5"/>
+<path d="M640 119 l6 6 l6 -6" stroke="#5F6368" stroke-width="1.8" fill="none"/>
+<text class="v0" x="314" y="127" font-size="14.5" font-weight="600" fill="#202124">checkWebsites</text>
+<text x="300" y="158" font-size="12.5" fill="#5F6368">Select event source</text>
+<rect class="h1" x="300" y="166" width="360" height="36" rx="6" fill="#fff" stroke="#DADCE0" stroke-width="1.5"/>
+<path d="M640 181 l6 6 l6 -6" stroke="#5F6368" stroke-width="1.8" fill="none"/>
+<text class="v1" x="314" y="189" font-size="14.5" font-weight="600" fill="#202124">Time-driven</text>
+<text x="300" y="220" font-size="12.5" fill="#5F6368">Select type of time based trigger</text>
+<rect class="h2" x="300" y="228" width="360" height="36" rx="6" fill="#fff" stroke="#DADCE0" stroke-width="1.5"/>
+<path d="M640 243 l6 6 l6 -6" stroke="#5F6368" stroke-width="1.8" fill="none"/>
+<text class="v2" x="314" y="251" font-size="14.5" font-weight="600" fill="#202124">Minutes timer</text>
+<text x="300" y="282" font-size="12.5" fill="#5F6368">Select minute interval</text>
+<rect class="h3" x="300" y="290" width="360" height="36" rx="6" fill="#fff" stroke="#DADCE0" stroke-width="1.5"/>
+<path d="M640 305 l6 6 l6 -6" stroke="#5F6368" stroke-width="1.8" fill="none"/>
+<text class="v3" x="314" y="313" font-size="14.5" font-weight="600" fill="#202124">Every 5 minutes</text>
+<g class="sv"><rect x="580" y="340" width="80" height="34" rx="17" fill="#1A73E8"/><text x="620" y="362" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">Save</text></g>
+<text x="500" y="362" text-anchor="end" font-size="14" font-weight="600" fill="#1A73E8">Cancel</text>
+<g class="ok"><rect x="716" y="170" width="200" height="76" rx="14" fill="#1B1E24" stroke="#3A9A6A" stroke-opacity=".6"/>
+<circle cx="742" cy="208" r="12" fill="#3A9A6A"/><path d="M736 208l4 4l8 -9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="762" y="203" font-size="13.5" font-weight="700" fill="#fff">Trigger saved</text>
+<text x="762" y="222" font-size="12" fill="#9AA0A8">checks every 5 minutes</text></g>
+<text x="135" y="200" text-anchor="middle" font-size="44">⏰</text>
+<text x="135" y="240" text-anchor="middle" font-size="13" font-weight="600" fill="#9AA0A8">Triggers</text>
+<text x="135" y="258" text-anchor="middle" font-size="12" fill="#6B7080">(alarm clock icon)</text>
+</svg>
